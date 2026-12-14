@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nonogram-studio"
+version = "1.0.0"
+description = "Turn images into nonogram (picross) puzzles with guaranteed unique solutions"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "xike" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+pillow = ["Pillow"]
+
+[project.scripts]
+nonogram-studio = "nonogram_studio.cli:main"
+
+[tool.setuptools]
+packages = ["nonogram_studio"]
